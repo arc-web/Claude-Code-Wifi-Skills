@@ -1,8 +1,8 @@
 <p align="center">
-  <a href="./assets/demo.mp4"><img src="./assets/demo.gif" alt="Claude Code WiFi Skills: find the spikes, fix the sticky band, prove the result" width="720"></a>
+  <a href="./assets/demo.mp4"><img src="./assets/demo.gif" alt="Claude Code Wifi Skills demo: find the spikes, fix the sticky band, prove the result" width="720"></a>
 </p>
 
-<h1 align="center">Claude Code WiFi Skills</h1>
+<h1 align="center">Claude Code Wifi Skills</h1>
 
 <p align="center"><strong>Your WiFi isn't slow. It spikes.</strong><br>Agent skills that find why, fix it one change at a time, and prove it with numbers.</p>
 
@@ -12,6 +12,8 @@
   <img alt="Works with Claude Code and Codex" src="https://img.shields.io/badge/works%20with-Claude%20Code%20%7C%20Codex-4f8cff">
   <img alt="macOS and Windows" src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows-555">
 </p>
+
+**Claude Code Wifi Skills** is a free, open-source (MIT) set of agent skills for Claude Code and Codex that diagnoses and fixes WiFi lag, choppy Zoom, Meet and Teams calls, Macs stuck on 2.4 GHz, latency spikes from AirDrop and Universal Control, and bufferbloat, on macOS and Windows.
 
 **One measured case:** two Macs next to the router went from **92 to 221 Mbps**, and delay under load from **240 to 1040 RPM**, with one reconnect and one router setting. No new hardware, no new plan.
 
@@ -103,6 +105,32 @@ Every skill here came from a real home network that went wrong during real calls
 - **[call-check](./skills/wifi/call-check/SKILL.md)**: Check a machine is ready for a video call without slowing a live one.
 
 Docs pages for every skill are in [`docs/wifi/`](./docs/wifi/). Beta skills are in [`skills/in-progress/`](./skills/in-progress/).
+
+## FAQ
+
+### What is Claude Code Wifi Skills?
+
+A set of seven agent skills that turn Claude Code (or Codex) into a careful WiFi troubleshooter. It measures your network, finds the cause of lag, changes one thing at a time with your permission, and proves the result with a before and after.
+
+### How do I fix Zoom lag on WiFi with Claude Code?
+
+Install the plugin and say "my Zoom calls are choppy". The agent runs [`call-check`](./skills/wifi/call-check/SKILL.md) (light checks only while a call is live) and [`wifi-diagnose`](./skills/wifi/wifi-diagnose/SKILL.md), which reads the worst pings to your router rather than the average.
+
+### Why is my Mac stuck on 2.4 GHz next to the router?
+
+macOS only roams when the signal gets weak (Apple documents about -75 dBm), so a Mac that joined 2.4 GHz stays there while the signal is good. [`band-check`](./skills/wifi/band-check/SKILL.md) finds it and moves only that machine to 5 GHz, after asking.
+
+### Does Universal Control or AirDrop cause WiFi latency spikes?
+
+They can. They share a peer radio (AWDL) that hops channels, which shows up as 70 to 130 ms spikes about every half second. Setting AirDrop to off does not stop it while Universal Control or Handoff is on. [`peer-radio-check`](./skills/wifi/peer-radio-check/SKILL.md) proves the pattern and lays out the trade.
+
+### How do I test bufferbloat on a Mac?
+
+Run `networkQuality` (built into macOS) when no call is live. [`busy-line`](./skills/wifi/busy-line/SKILL.md) reads its responsiveness in RPM, compares download and upload, and tells you whether the router's SQM setting can help or the line itself is the limit.
+
+### Will these skills change my router or slow my internet?
+
+Not without asking. Every change is explained with its side effect and rollback first, heavy tests wait until no call is running, and nothing runs in the background.
 
 ## Credits
 
