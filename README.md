@@ -1,6 +1,19 @@
-# Claude Code WiFi Skills
+<p align="center">
+  <a href="./assets/demo.mp4"><img src="./assets/demo.gif" alt="Claude Code WiFi Skills: find the spikes, fix the sticky band, prove the result" width="720"></a>
+</p>
 
-Agent skills that fix WiFi the way a network engineer would, not the way a forum thread would.
+<h1 align="center">Claude Code WiFi Skills</h1>
+
+<p align="center"><strong>Your WiFi isn't slow. It spikes.</strong><br>Agent skills that find why, fix it one change at a time, and prove it with numbers.</p>
+
+<p align="center">
+  <a href="./LICENSE"><img alt="MIT license" src="https://img.shields.io/github/license/arc-web/claude-code-wifi-skills"></a>
+  <a href="https://github.com/arc-web/claude-code-wifi-skills/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/arc-web/claude-code-wifi-skills"></a>
+  <img alt="Works with Claude Code and Codex" src="https://img.shields.io/badge/works%20with-Claude%20Code%20%7C%20Codex-4f8cff">
+  <img alt="macOS and Windows" src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows-555">
+</p>
+
+**One measured case:** two Macs next to the router went from **92 to 221 Mbps**, and delay under load from **240 to 1040 RPM**, with one reconnect and one router setting. No new hardware, no new plan.
 
 Bad WiFi is hard to fix because every symptom looks the same: "Zoom is choppy." Agents make it worse. They run a speed test during your call, blame your internet provider, tell you to restart the router, and change five settings at once so nobody knows which one helped.
 
