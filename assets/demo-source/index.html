@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en" data-resolution="landscape">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #0b1020;
+        --panel: #121a33;
+        --ink: #f4f6fb;
+        --muted: #8a94b3;
+        --accent: #4f8cff;
+        --bad: #ff5d6c;
+        --good: #3ddc97;
+        --font-display: -apple-system, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+        --font-mono: "SF Mono", Menlo, Consolas, monospace;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--ground); }
+      #root {
+        position: relative; width: 100%; height: 100%;
+        font-family: var(--font-display); color: var(--ink);
+        background: radial-gradient(1200px 700px at 50% 40%, #16224a 0%, var(--ground) 70%);
+      }
+      .clip { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+      .kicker { font-size: 34px; color: var(--muted); letter-spacing: 0.02em; margin-bottom: 28px; }
+      .big { font-size: 112px; font-weight: 700; letter-spacing: -0.035em; line-height: 1.05; text-align: center; }
+      .big em { font-style: normal; color: var(--bad); }
+      svg.ping { margin-top: 60px; }
+      .term {
+        width: 1240px; background: var(--panel); border-radius: 22px; padding: 46px 56px;
+        font-family: var(--font-mono); font-size: 40px; line-height: 1.7;
+        box-shadow: 0 40px 120px rgba(0,0,0,0.45); border: 1px solid #22305c;
+      }
+      .term .p { color: var(--accent); }
+      .term .bad { color: var(--bad); }
+      .term .ok { color: var(--good); }
+      .term div { opacity: 0; }
+      .stats { display: flex; gap: 90px; }
+      .stat { text-align: center; }
+      .stat .label { font-size: 32px; color: var(--muted); margin-bottom: 18px; }
+      .stat .val { font-size: 104px; font-weight: 700; letter-spacing: -0.03em; }
+      .stat .val .from { color: var(--muted); font-weight: 500; }
+      .stat .val .to { color: var(--good); }
+      .stat .unit { font-size: 30px; color: var(--muted); margin-top: 8px; }
+      .logo { width: 120px; height: 120px; margin-bottom: 34px; }
+      .title { font-size: 104px; font-weight: 700; letter-spacing: -0.035em; }
+      .tag { font-size: 38px; color: var(--muted); margin-top: 18px; }
+      .cmd {
+        margin-top: 56px; font-family: var(--font-mono); font-size: 34px;
+        background: var(--panel); border: 1px solid #22305c; border-radius: 14px; padding: 22px 36px;
+      }
+      .cmd span { color: var(--accent); }
+      .url { margin-top: 30px; font-size: 30px; color: var(--muted); font-family: var(--font-mono); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="10" data-width="1920" data-height="1080">
+
+      <section id="s1" class="clip" data-start="0" data-duration="2.1" data-track-index="0">
+        <div class="big">Your WiFi isn't slow.<br /><em>It spikes.</em></div>
+        <svg class="ping" width="1200" height="180" viewBox="0 0 1200 180">
+          <path id="pingline" fill="none" stroke="#ff5d6c" stroke-width="6" stroke-linejoin="round"
+            d="M0 150 L100 150 L130 150 L150 30 L170 150 L300 150 L330 150 L350 20 L370 150 L500 150 L530 150 L550 40 L570 150 L700 150 L730 150 L750 25 L770 150 L900 150 L930 150 L950 35 L970 150 L1200 150" />
+        </svg>
+      </section>
+
+      <section id="s2" class="clip" data-start="2.1" data-duration="2.6" data-track-index="0">
+        <div class="term">
+          <div id="t1"><span class="p">&gt;</span> /wifi-diagnose</div>
+          <div id="t2"><span class="bad">spikes every 0.5 s</span></div>
+          <div id="t3"><span class="bad">stuck on 2.4 GHz</span></div>
+        </div>
+      </section>
+
+      <section id="s3" class="clip" data-start="4.7" data-duration="2.2" data-track-index="0">
+        <div class="kicker">One change at a time</div>
+        <div class="stats">
+          <div class="stat"><div class="label">Download</div><div class="val"><span class="from">92</span> → <span class="to">221</span></div><div class="unit">Mbps</div></div>
+          <div class="stat"><div class="label">Responsiveness</div><div class="val"><span class="from">240</span> → <span class="to">1040</span></div><div class="unit">RPM under load</div></div>
+        </div>
+      </section>
+
+      <section id="s4" class="clip" data-start="6.9" data-duration="3.1" data-track-index="0">
+        <svg class="logo" viewBox="0 0 64 64" fill="none" stroke="#4f8cff" stroke-width="5" stroke-linecap="round"><path d="M8 26a34 34 0 0 1 48 0"/><path d="M16 35a22 22 0 0 1 32 0"/><path d="M24 44a10 10 0 0 1 16 0"/><circle cx="32" cy="52" r="3" fill="#4f8cff" stroke="none"/></svg>
+        <div class="title">Claude Code WiFi Skills</div>
+        <div class="tag">Measure the long tail. Prove every change.</div>
+        <div class="cmd"><span>$</span> claude plugin install wifi-skills@claude-code-wifi-skills</div>
+        <div class="url">github.com/arc-web/claude-code-wifi-skills</div>
+      </section>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const len = 2200;
+      gsap.set("#pingline", { strokeDasharray: len, strokeDashoffset: len });
+
+      tl.fromTo("#s1 .big", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.05);
+      tl.to("#pingline", { strokeDashoffset: 0, duration: 1.4, ease: "none" }, 0.35);
+      tl.to("#s1", { opacity: 0, duration: 0.2 }, 1.9);
+
+      tl.fromTo("#s2 .term", { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.3, ease: "power3.out" }, 2.1);
+      ["#t1", "#t2", "#t3"].forEach((id, i) => {
+        tl.fromTo(id, { opacity: 0, x: -16 }, { opacity: 1, x: 0, duration: 0.2, ease: "power2.out" }, 2.15 + i * 0.15);
+      });
+      tl.to("#s2", { opacity: 0, duration: 0.2 }, 4.5);
+
+      tl.fromTo("#s3 .kicker", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.25 }, 4.7);
+      tl.fromTo("#s3 .stat", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.35, stagger: 0.12, ease: "power3.out" }, 4.75);
+      tl.fromTo("#s3 .to", { opacity: 0 }, { opacity: 1, duration: 0.25, stagger: 0.12 }, 5.2);
+      tl.to("#s3", { opacity: 0, duration: 0.2 }, 6.7);
+
+      tl.fromTo("#s4 .logo", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(1.6)" }, 6.9);
+      tl.fromTo("#s4 .title", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 6.95);
+      tl.fromTo("#s4 .tag", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 7.05);
+      tl.fromTo("#s4 .cmd", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3 }, 7.1);
+      tl.fromTo("#s4 .url", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 7.15);
+
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
