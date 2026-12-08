@@ -6,8 +6,8 @@
     "name": "arc-web",
     "url": "https://github.com/arc-web"
   },
-  "homepage": "https://github.com/arc-web/claude-code-wifi-skills",
-  "repository": "https://github.com/arc-web/claude-code-wifi-skills",
+  "homepage": "https://github.com/arc-web/Claude-Code-Wifi-Skills",
+  "repository": "https://github.com/arc-web/Claude-Code-Wifi-Skills",
   "license": "MIT",
   "keywords": ["wifi", "network", "latency", "zoom", "bufferbloat", "macos", "skills"],
   "skills": [

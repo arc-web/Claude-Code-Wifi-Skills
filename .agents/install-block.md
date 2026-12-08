@@ -7,7 +7,7 @@ One install story, one wording. `README.md` and every changelog entry say **this
 <canonical-block name="claude-code">
 
 ```bash
-claude plugin marketplace add arc-web/claude-code-wifi-skills
+claude plugin marketplace add arc-web/Claude-Code-Wifi-Skills
 claude plugin install wifi-skills@claude-code-wifi-skills
 ```
 
@@ -20,7 +20,7 @@ To update: `claude plugin marketplace update claude-code-wifi-skills`.
 <canonical-block name="manual">
 
 ```bash
-git clone https://github.com/arc-web/claude-code-wifi-skills.git
+git clone https://github.com/arc-web/Claude-Code-Wifi-Skills.git
 cd claude-code-wifi-skills && scripts/link-skills.sh
 ```
 

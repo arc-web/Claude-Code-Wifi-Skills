@@ -1,6 +1,6 @@
 # Scope
 
-This repo is a small, curated set of WiFi skills. Ideas are welcome, and each one is judged against the bar below. Issues are for tracking changes to the skills. Questions go to [GitHub Discussions](https://github.com/arc-web/claude-code-wifi-skills/discussions).
+This repo is a small, curated set of WiFi skills. Ideas are welcome, and each one is judged against the bar below. Issues are for tracking changes to the skills. Questions go to [GitHub Discussions](https://github.com/arc-web/Claude-Code-Wifi-Skills/discussions).
 
 ## The bar
 

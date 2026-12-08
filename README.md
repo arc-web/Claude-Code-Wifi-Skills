@@ -7,8 +7,8 @@
 <p align="center"><strong>Your WiFi isn't slow. It spikes.</strong><br>Agent skills that find why, fix it one change at a time, and prove it with numbers.</p>
 
 <p align="center">
-  <a href="./LICENSE"><img alt="MIT license" src="https://img.shields.io/github/license/arc-web/claude-code-wifi-skills"></a>
-  <a href="https://github.com/arc-web/claude-code-wifi-skills/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/arc-web/claude-code-wifi-skills"></a>
+  <a href="./LICENSE"><img alt="MIT license" src="https://img.shields.io/github/license/arc-web/Claude-Code-Wifi-Skills"></a>
+  <a href="https://github.com/arc-web/Claude-Code-Wifi-Skills/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/arc-web/Claude-Code-Wifi-Skills"></a>
   <img alt="Works with Claude Code and Codex" src="https://img.shields.io/badge/works%20with-Claude%20Code%20%7C%20Codex-4f8cff">
   <img alt="macOS and Windows" src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows-555">
 </p>
@@ -27,7 +27,7 @@ These skills are small, measured and reversible. They look at the **long tail** 
 <summary><strong>Claude Code</strong></summary>
 
 ```bash
-claude plugin marketplace add arc-web/claude-code-wifi-skills
+claude plugin marketplace add arc-web/Claude-Code-Wifi-Skills
 claude plugin install wifi-skills@claude-code-wifi-skills
 ```
 
@@ -39,7 +39,7 @@ To update: `claude plugin marketplace update claude-code-wifi-skills`.
 <summary><strong>Any other agent, or editable files</strong></summary>
 
 ```bash
-git clone https://github.com/arc-web/claude-code-wifi-skills.git
+git clone https://github.com/arc-web/Claude-Code-Wifi-Skills.git
 cd claude-code-wifi-skills && scripts/link-skills.sh
 ```
 

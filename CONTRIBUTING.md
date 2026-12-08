@@ -4,9 +4,9 @@ Every issue is judged against the bar in [`SCOPE.md`](./SCOPE.md). Read it first
 
 | You have | Go to |
 | --- | --- |
-| A skill that measured or did the wrong thing | [Bug issue](https://github.com/arc-web/claude-code-wifi-skills/issues/new?template=bug.yml) |
-| A change to an existing skill | [Idea issue](https://github.com/arc-web/claude-code-wifi-skills/issues/new?template=idea.yml) |
-| A question, or "how do I...?" | [Discussions](https://github.com/arc-web/claude-code-wifi-skills/discussions) |
+| A skill that measured or did the wrong thing | [Bug issue](https://github.com/arc-web/Claude-Code-Wifi-Skills/issues/new?template=bug.yml) |
+| A change to an existing skill | [Idea issue](https://github.com/arc-web/Claude-Code-Wifi-Skills/issues/new?template=idea.yml) |
+| A question, or "how do I...?" | [Discussions](https://github.com/arc-web/Claude-Code-Wifi-Skills/discussions) |
 
 ## Before you post
 
