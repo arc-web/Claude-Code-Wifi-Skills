@@ -1,0 +1,5 @@
+interface:
+  display_name: "Ask WiFi"
+  short_description: "Pick the right WiFi skill for your symptom"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,22 @@
+{
+  "name": "wifi-skills",
+  "version": "0.1.0",
+  "description": "Agent skills that fix WiFi the way a network engineer would: measure the long tail, find the sticky band and the peer radio, fix busy-line delay, and prove every change with a before and after.",
+  "author": {
+    "name": "arc-web",
+    "url": "https://github.com/arc-web"
+  },
+  "homepage": "https://github.com/arc-web/claude-code-wifi-skills",
+  "repository": "https://github.com/arc-web/claude-code-wifi-skills",
+  "license": "MIT",
+  "keywords": ["wifi", "network", "latency", "zoom", "bufferbloat", "macos", "skills"],
+  "skills": [
+    "./skills/wifi/ask-wifi",
+    "./skills/wifi/wifi-diagnose",
+    "./skills/wifi/band-check",
+    "./skills/wifi/peer-radio-check",
+    "./skills/wifi/busy-line",
+    "./skills/wifi/call-check",
+    "./skills/wifi/router-audit"
+  ]
+}

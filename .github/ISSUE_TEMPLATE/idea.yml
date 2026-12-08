@@ -1,0 +1,15 @@
+name: Idea or feedback
+description: A change to an existing skill, backed by a real session. Read SCOPE.md first.
+labels: ["idea"]
+body:
+  - type: textarea
+    id: failure
+    attributes:
+      label: The observed failure
+      description: What went wrong in a real session, with redacted numbers.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: The change you suggest

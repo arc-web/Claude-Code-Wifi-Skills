@@ -1,0 +1,24 @@
+name: Bug
+description: A skill measured or did the wrong thing in a real session.
+labels: ["bug"]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      placeholder: wifi-diagnose
+    validations:
+      required: true
+  - type: textarea
+    id: numbers
+    attributes:
+      label: What it measured (redacted)
+      description: Gateway ping summary, band and channel, anything the skill printed. Mask SSIDs, MAC addresses and public IPs.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Wi-Fi Diagnose"
+  short_description: "Measure Wi-Fi lag and find the cause, read-only"

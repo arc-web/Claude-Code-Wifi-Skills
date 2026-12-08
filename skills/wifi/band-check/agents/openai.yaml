@@ -1,0 +1,3 @@
+interface:
+  display_name: "Band Check"
+  short_description: "Find a Mac stuck on 2.4 GHz and move it to 5 GHz"

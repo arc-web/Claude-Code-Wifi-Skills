@@ -1,0 +1,5 @@
+interface:
+  display_name: "Router Audit"
+  short_description: "Audit router settings, change one at a time"
+policy:
+  allow_implicit_invocation: false

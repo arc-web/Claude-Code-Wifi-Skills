@@ -1,0 +1,3 @@
+interface:
+  display_name: "Busy Line"
+  short_description: "Measure delay under load (bufferbloat)"

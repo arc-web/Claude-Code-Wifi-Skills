@@ -1,0 +1,3 @@
+interface:
+  display_name: "Peer Radio Check"
+  short_description: "Spot AWDL spikes and see which feature causes them"
